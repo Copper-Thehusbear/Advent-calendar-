@@ -105,7 +105,7 @@ export default function EntrancePage() {
               CRABMAS
             </h1>
             <p className="font-display text-sm text-forest-700/70 italic mt-1">
-              24 Days With My Little Frog
+              24 Days of Christmas for My Mini Crab Stick
             </p>
             <div className="flex items-center justify-center gap-2 mt-3">
               <div className="h-px bg-forest-700/20 flex-1" />
