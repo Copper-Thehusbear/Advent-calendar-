@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Snow from "@/components/Snow";
 import FrogCursor from "@/components/FrogCursor";
+import CrabmasMascots from "@/components/CrabmasMascots";
 import GiftBox from "@/components/GiftBox";
 import CountdownTimer from "@/components/CountdownTimer";
 import { DEFAULT_CARDS } from "@/lib/constants";
@@ -52,7 +53,7 @@ export default function CalendarPage() {
     return (
       <div className="min-h-dvh bg-forest-radial flex items-center justify-center">
         <div className="text-center space-y-3">
-          <span className="text-4xl animate-bounce-gentle block">🐸</span>
+          <CrabmasMascots className="mx-auto w-20 h-auto rounded-lg animate-float" />
           <p className="text-cream/40 font-body text-sm">Loading your surprises…</p>
         </div>
       </div>
@@ -78,9 +79,7 @@ export default function CalendarPage() {
           </p>
           <div className="flex items-center justify-center gap-3 mt-4">
             <div className="h-px bg-gold/20 flex-1 max-w-20" />
-            <span className="text-2xl animate-float">🐸</span>
-            <span className="text-gold/40 text-sm font-sans">×</span>
-            <span className="text-2xl animate-float" style={{ animationDelay: "1s" }}>🦀</span>
+            <CrabmasMascots className="w-24 h-auto rounded-lg border border-gold/30" />
             <div className="h-px bg-gold/20 flex-1 max-w-20" />
           </div>
         </header>
