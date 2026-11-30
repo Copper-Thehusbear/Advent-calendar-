@@ -257,7 +257,7 @@ export const DEFAULT_CARDS: DayCard[] = [
     type: "love-note",
     emoji: "✌️",
     imageUrl: "/images/day-23.png",
-    giftHint: "",
+    giftHint: "🔍 Mirror, mirror on the wall… look behind the magic mirror where you check your outfit.",
     backgroundColor: "#1a3d2b",
     accentColor: "#e8c97a",
   },
