@@ -74,7 +74,7 @@ export default function CalendarPage() {
             CRABMAS
           </h1>
           <p className="font-display text-cream/60 italic text-lg mt-1">
-            24 Days With My Little Frog
+            24 Days of Christmas for My Mini Crab Stick
           </p>
           <div className="flex items-center justify-center gap-3 mt-4">
             <div className="h-px bg-gold/20 flex-1 max-w-20" />
@@ -141,7 +141,7 @@ export default function CalendarPage() {
         <footer className="text-center mt-10 animate-fade-in" style={{ animationDelay: "0.9s" }}>
           <div className="flex items-center justify-center gap-2 text-cream/20 text-xs font-sans">
             <span>🌿</span>
-            <span>Made with love · Mini Crab Stick</span>
+            <span>Made with love · Little Frog</span>
             <span>🌿</span>
           </div>
         </footer>
