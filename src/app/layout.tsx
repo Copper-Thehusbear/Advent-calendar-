@@ -21,7 +21,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "CRABMAS — 24 Days With My Little Frog",
+  title: "CRABMAS — 24 Days of Christmas for My Mini Crab Stick",
   description: "A secret advent calendar, made with love.",
   robots: "noindex, nofollow",
 };
