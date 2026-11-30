@@ -375,7 +375,7 @@ function LockedView({ dayId }: { dayId: number }) {
         <span className="text-6xl block mb-4 opacity-50">🔒</span>
         <h2 className="font-display text-2xl text-gold mb-3">Not yet…</h2>
         <p className="text-cream/60 font-body text-sm leading-relaxed mb-6">
-          December {dayId} hasn&apos;t arrived yet, my Little Frog.<br />
+          December {dayId} hasn&apos;t arrived yet, my Mini Crab Stick.<br />
           Good things are worth waiting for.
         </p>
         <Link
