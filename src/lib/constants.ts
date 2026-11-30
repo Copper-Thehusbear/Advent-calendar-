@@ -9,7 +9,7 @@ export const TIMEZONE = "Asia/Bangkok";
 export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 1,
-    title: "Day 1 — Hai Ti Lao",
+    title: "Day 1 — Haidilao",
     message: "We have a flawless hotpot arrangement.\n\nYou eat everything green. I eat everything that used to have a face. No conflict. No negotiation.\n\nHonestly? I think this is love.\n\nMerry Christmas, my Mini Crab Stick. May your mushrooms always be fresh. 🍄🎄",
     type: "memory",
     emoji: "🍲",
@@ -21,7 +21,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 2,
     title: "Day 2 — The Dinner I Planned",
-    message: "I planned everything.\n\nYou showed up and smiled like that.\n\nWorth it. Completely worth it.\n\nHappy Anniversary, my Mini Crab Stick. 🥂",
+    message: "I planned everything.\n\nYou showed up and smiled like that.\n\nWorth it. Completely worth it.\n\nHappy anniversary, my Mini Crab Stick. 🥂",
     type: "memory",
     emoji: "🥂",
     imageUrl: "/images/day-02.png",
@@ -75,8 +75,8 @@ export const DEFAULT_CARDS: DayCard[] = [
   },
   {
     id: 7,
-    title: "Day 7 — Omu",
-    message: "This is not a furniture store.\n\nThis is Omu. CTW. We were waiting for the katsu curry and it had not arrived yet.\n\nI was fine. You were… managing.\n\nThe food came eventually. You were immediately a different person.\n\nI love you at both settings. 🍛",
+    title: "Day 7 — OMU",
+    message: "This is not a furniture store.\n\nThis is OMU at centralwOrld. We were waiting for the katsu curry and it had not arrived yet.\n\nI was fine. You were… managing.\n\nThe food came eventually. You were immediately a different person.\n\nI love you at both settings. 🍛",
     type: "memory",
     emoji: "🍛",
     imageUrl: "/images/day-07.png",
@@ -87,7 +87,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 8,
     title: "Day 8 — Squeeze Society",
-    message: "Squeeze Society. Shane and Taylor's place, brand new, just opened.\n\nWe showed up. We ordered something green and very healthy looking.\n\nGood friends. Good juice. Good company. 🥤",
+    message: "Squeeze Society. Shane and Taylor's place, brand new, just opened.\n\nWe showed up. We ordered something green and very healthy-looking.\n\nGood friends. Good juice. Good company. 🥤",
     type: "memory",
     emoji: "🥤",
     imageUrl: "/images/day-08.png",
@@ -98,7 +98,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 9,
     title: "Day 9 — One Year ✨",
-    message: "9/11.\n\nOne year ago, something shifted.\n\nI remember this night. The river behind us, the city lights, and you — looking like you were exactly where you were meant to be.\n\nI didn't know then what this would become. But I know now.\n\nHappy Anniversary, my Mini Crab Stick. 🐸🦀",
+    message: "9 November.\n\nOne year ago, something shifted.\n\nI remember this night. The river behind us, the city lights, and you — looking like you were exactly where you were meant to be.\n\nI didn't know then what this would become. But I know now.\n\nHappy anniversary, my Mini Crab Stick. 🐸🦀",
     type: "memory",
     emoji: "💛",
     imageUrl: "/images/day-09.png",
@@ -110,7 +110,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 10,
     title: "Day 10 — That Look",
-    message: "Chocolate Craft. Talat Noi.\n\nWhatever was in that cup, your eyes said everything.\n\nI think about this face on bad days. It helps. ☕",
+    message: "Craft chocolate in Talat Noi.\n\nWhatever was in that cup, your eyes said everything.\n\nI think about this face on bad days. It helps. ☕",
     type: "love-note",
     emoji: "☕",
     imageUrl: "/images/day-10.png",
@@ -121,7 +121,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 11,
     title: "Day 11 — Doing Absolutely Nothing",
-    message: "The mall just renovated. We went to look at it.\n\nThat's it. That's the whole plan.\n\nYou found a drink and started posing like this was a photoshoot.\n\nExactly what I wanted. 🛍️",
+    message: "The mall had just been renovated. We went to look at it.\n\nThat's it. That's the whole plan.\n\nYou found a drink and started posing as if this were a photo shoot.\n\nExactly what I wanted. 🛍️",
     type: "memory",
     emoji: "🛍️",
     imageUrl: "/images/day-11.png",
@@ -143,7 +143,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 13,
     title: "Day 13 — The Lift",
-    message: "This is the lift in the condo.\n\nNothing happened. We were just going somewhere.\n\nYou grabbed me from behind and I thought — why do I look like that.\n\nYou look great by the way. 🛗",
+    message: "This is the lift in the condo.\n\nNothing happened. We were just going somewhere.\n\nYou grabbed me from behind and I thought — why do I look like that?\n\nYou look great, by the way. 🛗",
     type: "memory",
     emoji: "🛗",
     imageUrl: "/images/day-13.png",
@@ -165,7 +165,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 15,
     title: "Day 15 — Morning Walk",
-    message: "Benjasiri Park. Early morning. Just walking.\n\nYou climbed above me somehow and made that face.\n\nI don't know why. You don't either, probably.\n\nThis is us before 9am and I think that's beautiful. 🌿",
+    message: "Benjasiri Park. Early morning. Just walking.\n\nYou climbed above me somehow and made that face.\n\nI don't know why. You don't either, probably.\n\nThis is us before 9 am and I think that's beautiful. 🌿",
     type: "memory",
     emoji: "🌿",
     imageUrl: "/images/day-15.png",
@@ -176,7 +176,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 16,
     title: "Day 16 — Before Seoul",
-    message: "You were leaving for Korea. On Valentine's Day.\n\nSo you bought me flowers first.\n\nYou handed them over like it was nothing. Like of course you'd do this.\n\nI kept them until they were completely dead. 🌸",
+    message: "You were leaving for Korea. On Valentine's Day.\n\nSo you bought me flowers first.\n\nYou handed them over like it was nothing. As if, of course, you'd do this.\n\nI kept them until they were completely dead. 🌸",
     type: "love-note",
     emoji: "🌸",
     imageUrl: "/images/day-16.png",
@@ -187,7 +187,7 @@ export const DEFAULT_CARDS: DayCard[] = [
   {
     id: 17,
     title: "Day 17 — The Signature Move",
-    message: "A café. Old school. By the river.\n\nYou framed your face with your hands like this is something you just do.\n\nIt is something you just do.\n\nI've accepted it. I've started expecting it. I would be disappointed without it. ☕",
+    message: "An old-school café. By the river.\n\nYou framed your face with your hands as if this is something you just do.\n\nIt is something you just do.\n\nI've accepted it. I've started expecting it. I would be disappointed without it. ☕",
     type: "memory",
     emoji: "🫶",
     imageUrl: "/images/day-17.png",
