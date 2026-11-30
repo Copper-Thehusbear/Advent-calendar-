@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import Snow from "@/components/Snow";
 import FrogCursor from "@/components/FrogCursor";
+import CrabmasMascots from "@/components/CrabmasMascots";
 import type { DayCard } from "@/types";
 
 interface DayData {
@@ -105,7 +106,7 @@ export default function DayPage({ params }: { params: Promise<{ id: string }> })
     return (
       <div className="min-h-dvh bg-forest-radial flex items-center justify-center">
         <div className="text-center space-y-4">
-          <span className="text-5xl">🐸</span>
+          <CrabmasMascots className="mx-auto w-20 h-auto rounded-lg animate-float" />
           <p className="text-cream/60 font-body">Something went wrong…</p>
           <Link href="/calendar" className="text-gold/70 text-sm hover:text-gold">← Back to calendar</Link>
         </div>
@@ -359,7 +360,7 @@ export default function DayPage({ params }: { params: Promise<{ id: string }> })
         </div>
 
         <p className="text-center text-cream/20 text-xs mt-8 font-body italic">
-          With love, Little Frog 🐸
+          With love, Little Frog
         </p>
       </div>
     </main>
@@ -372,7 +373,7 @@ function LockedView({ dayId }: { dayId: number }) {
       <Snow count={20} />
       <FrogCursor />
       <div className="relative z-10 max-w-sm mx-4 text-center animate-fade-in">
-        <span className="text-6xl block mb-4 opacity-50">🔒</span>
+        <CrabmasMascots className="mx-auto w-24 h-auto rounded-lg mb-4" />
         <h2 className="font-display text-2xl text-gold mb-3">Not yet…</h2>
         <p className="text-cream/60 font-body text-sm leading-relaxed mb-6">
           December {dayId} hasn&apos;t arrived yet, my Mini Crab Stick.<br />
