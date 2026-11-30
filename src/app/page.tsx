@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import Snow from "@/components/Snow";
 import FrogCursor from "@/components/FrogCursor";
+import CrabmasMascots from "@/components/CrabmasMascots";
 
 const HINTS = [
   "Psst… it's something you say to me.",
@@ -90,7 +91,7 @@ export default function EntrancePage() {
         {/* House illustration */}
         <div className="text-center mb-6 animate-float">
           <div className="inline-block relative">
-            <span className="text-6xl">🏠</span>
+            <CrabmasMascots className="mx-auto w-[150px] h-auto rounded-xl border border-gold/40 shadow-lg" />
             <span className="absolute -top-2 -right-2 text-2xl animate-twinkle">⭐</span>
           </div>
         </div>
@@ -109,7 +110,7 @@ export default function EntrancePage() {
             </p>
             <div className="flex items-center justify-center gap-2 mt-3">
               <div className="h-px bg-forest-700/20 flex-1" />
-              <span className="text-lg">🐸🦀</span>
+              <span className="text-gold">✦</span>
               <div className="h-px bg-forest-700/20 flex-1" />
             </div>
           </div>
